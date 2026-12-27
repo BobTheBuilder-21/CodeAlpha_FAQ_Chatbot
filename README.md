@@ -4,6 +4,10 @@
 ## Project Overview
 This project is an interactive FAQ chatbot developed using Python and Machine Learning techniques. It answers predefined questions related to Artificial Intelligence and Programming.
 
+## Application Preview
+
+![FAQ Chatbot Interface](chatbot-ui.png)
+
 ## Features
 - Interactive chat interface using Streamlit.
 - FAQ-based question answering.
